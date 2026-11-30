@@ -4,11 +4,11 @@
 
 ## Developer
 
-* [Refined GitHub](https://github.com/sindresorhus/refined-github) ⭐ 32,557 | 🐛 78 | 🌐 TypeScript | 📅 2026-11-29 - Simplifies the GitHub interface and adds useful features.
-* [Octotree](https://github.com/buunguyen/octotree) ⭐ 23,331 | 🐛 2 | 🌐 JavaScript | 📅 2024-06-06 - Gives a file tree view on the side of each repository that you visit that you can use to navigate over the codebase.
-* [Redux Devtools](https://github.com/zalmoxisus/redux-devtools-extension) ⭐ 13,430 | 🐛 265 | 🌐 JavaScript | 📅 2023-11-07 - Adds debugging for Redux to Chrome Dev tools.
+* [Refined GitHub](https://github.com/sindresorhus/refined-github) ⭐ 32,560 | 🐛 55 | 🌐 TypeScript | 📅 2026-11-30 - Simplifies the GitHub interface and adds useful features.
+* [Octotree](https://github.com/buunguyen/octotree) ⭐ 23,333 | 🐛 2 | 🌐 JavaScript | 📅 2024-06-06 - Gives a file tree view on the side of each repository that you visit that you can use to navigate over the codebase.
+* [Redux Devtools](https://github.com/zalmoxisus/redux-devtools-extension) ⭐ 13,431 | 🐛 265 | 🌐 JavaScript | 📅 2023-11-07 - Adds debugging for Redux to Chrome Dev tools.
 * [VisBug](https://github.com/GoogleChromeLabs/ProjectVisBug) ⚠️ Archived - Make any webpage feel like an artboard.
-* [JSON formatter](https://github.com/callumlocke/json-formatter) ⭐ 4,136 | 🐛 1 | 🌐 TypeScript | 📅 2026-09-04 - Makes JSON/JSONP easy to read.
+* [JSON formatter](https://github.com/callumlocke/json-formatter) ⭐ 4,135 | 🐛 1 | 🌐 TypeScript | 📅 2026-09-04 - Makes JSON/JSONP easy to read.
 * [Chrome Dev Tools Dark Theme](https://github.com/mauricecruz/chrome-devtools-zerodarkmatrix-theme) ⭐ 1,993 | 🐛 7 | 🌐 JavaScript | 📅 2018-12-11 - Simply adds night theme to Chrome dev tools.
 * [Awesome Autocomplete For Github](https://github.com/algolia/github-awesome-autocomplete) ⚠️ Archived - Adds autocomplete for GitHub's search bar.
 * [Lovely forks](https://github.com/musically-ut/lovely-forks) ⭐ 680 | 🐛 16 | 🌐 JavaScript | 📅 2026-10-23 - Show notable forks of GitHub repositories under their names.
@@ -32,21 +32,21 @@
 ## General
 
 * [Buster](https://github.com/dessant/buster) ⭐ 9,414 | 🐛 52 | 🌐 JavaScript | 📅 2026-11-16 - Captcha solver extension for humans.
-* [Violentmonkey](https://github.com/violentmonkey/violentmonkey) ⭐ 9,261 | 🐛 87 | 🌐 JavaScript | 📅 2026-11-28 - Provides userscripts support for browsers.
-* [Stylus](https://github.com/openstyles/stylus/) ⭐ 7,042 | 🐛 92 | 🌐 JavaScript | 📅 2026-11-29 - Lets you customize websites to any color scheme you like with a lot of styles that you can already choose from.
-* [Surfingkeys](https://github.com/brookhong/Surfingkeys) ⭐ 6,220 | 🐛 381 | 🌐 JavaScript | 📅 2026-11-28 - Map your keys for web surfing, expand your browser with javascript and keyboard.
+* [Violentmonkey](https://github.com/violentmonkey/violentmonkey) ⭐ 9,266 | 🐛 87 | 🌐 JavaScript | 📅 2026-11-30 - Provides userscripts support for browsers.
+* [Stylus](https://github.com/openstyles/stylus/) ⭐ 7,043 | 🐛 92 | 🌐 JavaScript | 📅 2026-11-29 - Lets you customize websites to any color scheme you like with a lot of styles that you can already choose from.
+* [Surfingkeys](https://github.com/brookhong/Surfingkeys) ⭐ 6,222 | 🐛 381 | 🌐 JavaScript | 📅 2026-11-28 - Map your keys for web surfing, expand your browser with javascript and keyboard.
 * [uMatrix](https://github.com/gorhill/uMatrix) ⚠️ Archived - Point and click matrix to filter net requests according to source, destination and type.
 * [Reddit Enhacement Suite](https://github.com/honestbleeps/Reddit-Enhancement-Suite) ⭐ 4,556 | 🐛 672 | 🌐 JavaScript | 📅 2026-11-23 - Includes many features that enhances your Reddit browsing experience.
-* [Video Speed Controller](https://github.com/igrigorik/videospeed) ⭐ 4,488 | 🐛 18 | 🌐 JavaScript | 📅 2026-11-29 - HTML5 video speed controller.
-* [Search by Image](https://github.com/dessant/search-by-image) ⭐ 3,842 | 🐛 79 | 🌐 JavaScript | 📅 2026-06-27 - Browser extension for reverse image search.
+* [Video Speed Controller](https://github.com/igrigorik/videospeed) ⭐ 4,489 | 🐛 18 | 🌐 JavaScript | 📅 2026-11-29 - HTML5 video speed controller.
+* [Search by Image](https://github.com/dessant/search-by-image) ⭐ 3,843 | 🐛 79 | 🌐 JavaScript | 📅 2026-06-27 - Browser extension for reverse image search.
 * [Redirector](https://chrome.google.com/webstore/detail/redirector/ocgpenflpmgnfapjedencafcfakcekcd) - Automatically redirect pages based on user-defined rules. Examples [here](https://github.com/einaregilsson/Redirector/wiki/Examples-From-Help-File) ⭐ 2,110 | 🐛 177 | 🌐 JavaScript | 📅 2025-07-27 and [here](https://github.com/einaregilsson/Redirector/wiki/Some-Examples) ⭐ 2,110 | 🐛 177 | 🌐 JavaScript | 📅 2025-07-27.
-* [Cookie AutoDelete](https://github.com/Cookie-AutoDelete/Cookie-AutoDelete) ⭐ 2,024 | 🐛 171 | 🌐 TypeScript | 📅 2025-12-26 - Extension that deletes cookies as soon as the tab closes. [Documentation](https://github.com/Cookie-AutoDelete/Cookie-AutoDelete/wiki/Documentation) ⭐ 2,024 | 🐛 171 | 🌐 TypeScript | 📅 2025-12-26 and [FAQ](https://github.com/Cookie-AutoDelete/Cookie-AutoDelete/wiki/FAQ:-Common-Questions-and-Issues) ⭐ 2,024 | 🐛 171 | 🌐 TypeScript | 📅 2025-12-26.
+* [Cookie AutoDelete](https://github.com/Cookie-AutoDelete/Cookie-AutoDelete) ⭐ 2,025 | 🐛 171 | 🌐 TypeScript | 📅 2025-12-26 - Extension that deletes cookies as soon as the tab closes. [Documentation](https://github.com/Cookie-AutoDelete/Cookie-AutoDelete/wiki/Documentation) ⭐ 2,025 | 🐛 171 | 🌐 TypeScript | 📅 2025-12-26 and [FAQ](https://github.com/Cookie-AutoDelete/Cookie-AutoDelete/wiki/FAQ:-Common-Questions-and-Issues) ⭐ 2,025 | 🐛 171 | 🌐 TypeScript | 📅 2025-12-26.
 * [Web Archives](https://github.com/dessant/web-archives) ⭐ 1,617 | 🐛 28 | 🌐 JavaScript | 📅 2026-06-27 - Browser extension for viewing archived and cached versions of web pages.
 * [Decentraleyes](https://github.com/Synzvato/decentraleyes) ⚠️ Archived - Improves privacy by intercepting requests to large third-party CDNs ([more info](https://github.com/Synzvato/decentraleyes/wiki/Simple-Introduction) ⚠️ Archived).
 * [KeePass Tusk](https://github.com/suBDavis/Tusk) ⭐ 524 | 🐛 76 | 🌐 JavaScript | 📅 2026-11-10 - KeePass-compatible browser extension for filling passwords.
-* [NooBoss](https://github.com/AInoob/NooBoss) ⭐ 329 | 🐛 45 | 🌐 JavaScript | 📅 2025-01-10 - Powerful Extensions Manager and Userscript Manager with many unique features.
+* [NooBoss](https://github.com/AInoob/NooBoss) ⭐ 328 | 🐛 45 | 🌐 JavaScript | 📅 2025-01-10 - Powerful Extensions Manager and Userscript Manager with many unique features.
 * [SimpleLogin](https://github.com/simple-login/browser-extension) ⭐ 249 | 🐛 49 | 🌐 Vue | 📅 2025-03-20 - Protect your email address using email alias. 100% open source and can be self-hosted.
-* [TabMerger](https://github.com/lbragile/TabMerger) ⭐ 192 | 🐛 1 | 🌐 TypeScript | 📅 2026-11-25 - Merges your tabs into one location to save memory usage and increase your productivity.
+* [TabMerger](https://github.com/lbragile/TabMerger) ⭐ 192 | 🐛 2 | 🌐 TypeScript | 📅 2026-11-30 - Merges your tabs into one location to save memory usage and increase your productivity.
 * [Smart HTTPS](https://github.com/ilGur1132/Smart-HTTPS) ⭐ 89 | 🐛 27 | 🌐 JavaScript | 📅 2026-01-26 - Automatically changes HTTP addresses to the secure HTTPS, and if loading encounters error, reverts it back to HTTP.
 * [Pinboard Pro](https://github.com/richardkall/pinboard-pro-chrome-extension) ⚠️ Archived - Google Chrome extension for Pinboard.in.
 * [Tabli](https://chrome.google.com/webstore/detail/tabli/igeehkedfibbnhbfponhjjplpkeomghi) - Simple, powerful tab manager.
@@ -95,4 +95,4 @@
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-29._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-30._
