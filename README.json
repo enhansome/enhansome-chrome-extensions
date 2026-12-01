@@ -15,11 +15,11 @@
             "id": 51769689,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-11-30T08:47:42Z",
-            "open_issues": 55,
+            "last_commit": "2026-11-30T19:43:40Z",
+            "open_issues": 58,
             "owner": "refined-github",
             "repo": "refined-github",
-            "stars": 32560,
+            "stars": 32562,
             "topics": [
               "browser-extension",
               "chrome-extension",
@@ -48,7 +48,7 @@
             "open_issues": 2,
             "owner": "ovity",
             "repo": "octotree",
-            "stars": 23333,
+            "stars": 23334,
             "topics": [
               "browser-extension",
               "chrome",
@@ -107,7 +107,7 @@
             "open_issues": 246,
             "owner": "GoogleChromeLabs",
             "repo": "ProjectVisBug",
-            "stars": 5764,
+            "stars": 5765,
             "topics": [
               "debugging-tool",
               "design-tools",
@@ -303,7 +303,7 @@
             "open_issues": 52,
             "owner": "dessant",
             "repo": "buster",
-            "stars": 9414,
+            "stars": 9420,
             "topics": [
               "browser-extension",
               "captcha",
@@ -328,11 +328,11 @@
             "id": 12558645,
             "language": "JavaScript",
             "license": "MIT",
-            "last_commit": "2026-11-30T07:39:17Z",
-            "open_issues": 87,
+            "last_commit": "2026-12-01T14:26:42Z",
+            "open_issues": 76,
             "owner": "violentmonkey",
             "repo": "violentmonkey",
-            "stars": 9266,
+            "stars": 9275,
             "topics": [
               "userscripts-support",
               "violentmonkey",
@@ -354,10 +354,10 @@
             "language": "JavaScript",
             "license": "GPL-3.0",
             "last_commit": "2026-11-29T10:07:47Z",
-            "open_issues": 92,
+            "open_issues": 93,
             "owner": "openstyles",
             "repo": "stylus",
-            "stars": 7043,
+            "stars": 7047,
             "topics": [
               "chrome-extension",
               "firefox-extension",
@@ -383,10 +383,10 @@
             "language": "JavaScript",
             "license": "MIT",
             "last_commit": "2026-11-28T03:34:53Z",
-            "open_issues": 381,
+            "open_issues": 379,
             "owner": "brookhong",
             "repo": "Surfingkeys",
-            "stars": 6222,
+            "stars": 6224,
             "topics": [
               "chrome",
               "chromium",
@@ -416,7 +416,7 @@
             "open_issues": 66,
             "owner": "gorhill",
             "repo": "uMatrix",
-            "stars": 4671,
+            "stars": 4672,
             "topics": []
           },
           "first_seen": "2026-08-28T13:24:22.604Z"
@@ -461,8 +461,8 @@
             "id": 17349273,
             "language": "JavaScript",
             "license": "MIT",
-            "last_commit": "2026-11-29T21:33:13Z",
-            "open_issues": 18,
+            "last_commit": "2026-12-01T10:28:04Z",
+            "open_issues": 19,
             "owner": "igrigorik",
             "repo": "videospeed",
             "stars": 4489,
@@ -486,7 +486,7 @@
             "open_issues": 79,
             "owner": "dessant",
             "repo": "search-by-image",
-            "stars": 3843,
+            "stars": 3847,
             "topics": [
               "browser-extension",
               "chrome-extension",
@@ -570,7 +570,7 @@
             "open_issues": 28,
             "owner": "dessant",
             "repo": "web-archives",
-            "stars": 1617,
+            "stars": 1618,
             "topics": [
               "archive",
               "browser-extension",
@@ -685,7 +685,7 @@
             "open_issues": 49,
             "owner": "simple-login",
             "repo": "browser-extension",
-            "stars": 249,
+            "stars": 250,
             "topics": [
               "chrome-extension",
               "firefox-extension"
@@ -705,8 +705,8 @@
             "id": 307575034,
             "language": "TypeScript",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-30T06:13:32Z",
-            "open_issues": 2,
+            "last_commit": "2026-12-01T05:41:33Z",
+            "open_issues": 0,
             "owner": "lbragile",
             "repo": "TabMerger",
             "stars": 192,
@@ -766,7 +766,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-30T10:40:33.407Z",
+    "last_updated": "2026-12-01T18:08:04.582Z",
     "original_repository_info": {
       "archived": false,
       "description": "Awesome Chrome Extensions",
@@ -775,7 +775,7 @@
       "language": null,
       "license": null,
       "last_commit": "2026-03-03T14:29:41Z",
-      "open_issues": 95,
+      "open_issues": 96,
       "owner": "gendotnew",
       "repo": "chrome-extensions",
       "stars": 482,
