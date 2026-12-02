@@ -16,10 +16,10 @@
             "language": "TypeScript",
             "license": "MIT",
             "last_commit": "2026-11-30T19:43:40Z",
-            "open_issues": 58,
+            "open_issues": 60,
             "owner": "refined-github",
             "repo": "refined-github",
-            "stars": 32562,
+            "stars": 32577,
             "topics": [
               "browser-extension",
               "chrome-extension",
@@ -48,7 +48,7 @@
             "open_issues": 2,
             "owner": "ovity",
             "repo": "octotree",
-            "stars": 23334,
+            "stars": 23337,
             "topics": [
               "browser-extension",
               "chrome",
@@ -303,7 +303,7 @@
             "open_issues": 52,
             "owner": "dessant",
             "repo": "buster",
-            "stars": 9420,
+            "stars": 9424,
             "topics": [
               "browser-extension",
               "captcha",
@@ -328,11 +328,11 @@
             "id": 12558645,
             "language": "JavaScript",
             "license": "MIT",
-            "last_commit": "2026-12-01T14:26:42Z",
-            "open_issues": 76,
+            "last_commit": "2026-12-02T09:49:20Z",
+            "open_issues": 75,
             "owner": "violentmonkey",
             "repo": "violentmonkey",
-            "stars": 9275,
+            "stars": 9282,
             "topics": [
               "userscripts-support",
               "violentmonkey",
@@ -353,11 +353,11 @@
             "id": 78330996,
             "language": "JavaScript",
             "license": "GPL-3.0",
-            "last_commit": "2026-11-29T10:07:47Z",
+            "last_commit": "2026-12-02T11:27:38Z",
             "open_issues": 93,
             "owner": "openstyles",
             "repo": "stylus",
-            "stars": 7047,
+            "stars": 7053,
             "topics": [
               "chrome-extension",
               "firefox-extension",
@@ -383,10 +383,10 @@
             "language": "JavaScript",
             "license": "MIT",
             "last_commit": "2026-11-28T03:34:53Z",
-            "open_issues": 379,
+            "open_issues": 378,
             "owner": "brookhong",
             "repo": "Surfingkeys",
-            "stars": 6224,
+            "stars": 6225,
             "topics": [
               "chrome",
               "chromium",
@@ -434,7 +434,7 @@
             "language": "JavaScript",
             "license": "GPL-3.0",
             "last_commit": "2026-11-23T22:44:02Z",
-            "open_issues": 672,
+            "open_issues": 673,
             "owner": "honestbleeps",
             "repo": "Reddit-Enhancement-Suite",
             "stars": 4556,
@@ -461,11 +461,11 @@
             "id": 17349273,
             "language": "JavaScript",
             "license": "MIT",
-            "last_commit": "2026-12-01T10:28:04Z",
+            "last_commit": "2026-12-02T10:15:34Z",
             "open_issues": 19,
             "owner": "igrigorik",
             "repo": "videospeed",
-            "stars": 4489,
+            "stars": 4490,
             "topics": []
           },
           "first_seen": "2026-08-28T13:24:22.604Z"
@@ -483,10 +483,10 @@
             "language": "JavaScript",
             "license": "GPL-3.0",
             "last_commit": "2026-06-27T11:49:36Z",
-            "open_issues": 79,
+            "open_issues": 80,
             "owner": "dessant",
             "repo": "search-by-image",
-            "stars": 3847,
+            "stars": 3849,
             "topics": [
               "browser-extension",
               "chrome-extension",
@@ -518,7 +518,7 @@
             "open_issues": 177,
             "owner": "einaregilsson",
             "repo": "Redirector",
-            "stars": 2110,
+            "stars": 2111,
             "topics": []
           },
           "first_seen": "2026-08-28T13:24:22.604Z"
@@ -685,7 +685,7 @@
             "open_issues": 49,
             "owner": "simple-login",
             "repo": "browser-extension",
-            "stars": 250,
+            "stars": 251,
             "topics": [
               "chrome-extension",
               "firefox-extension"
@@ -766,7 +766,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T18:08:04.582Z",
+    "last_updated": "2026-12-02T23:24:47.133Z",
     "original_repository_info": {
       "archived": false,
       "description": "Awesome Chrome Extensions",
